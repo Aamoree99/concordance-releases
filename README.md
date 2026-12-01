@@ -2,46 +2,38 @@
   <img src="assets/concordance.png" alt="Concordance" width="430">
 </p>
 
-# Concordance
+Concordance is a space 4X strategy game where fleets, colonies, and trade depend on the same supply network. Chart nearby systems, build new settlements, and decide whether to secure passage through diplomacy or send a fleet to contest it. Play solo against AI or start a two-player LAN match.
 
-A space 4X strategy game about building a power that can afford its ambitions. Survey star systems, establish colonies, and move real supplies across the galaxy. Trade for what you lack, negotiate passage, or send your fleet to cut a rival’s supply lines.
+## Download Concordance 0.2.0
 
-**[Download 0.2.0](https://github.com/Aamoree99/concordance-releases/releases/tag/v0.2.0)** · **[Report a bug](https://github.com/Aamoree99/concordance-releases/issues/new/choose)** · [По-русски](#по-русски)
-
-Play solo against AI or start a two-player LAN match. The game supports English and Russian.
-
-## Downloads
-
-| Platform | Package | Start the game |
+| Platform | Game package | Launch |
 | --- | --- | --- |
-| macOS · Apple silicon or Intel | [Universal ZIP](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/Concordance-0.2.0-macOS-universal.zip) | Extract the ZIP, move `Concordance.app` to Applications, and open it. |
-| Windows · Intel or AMD | [x64 ZIP](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/Concordance-0.2.0-Windows-x64.zip) | Extract the entire archive and open `Concordance.exe`. |
-| Windows · ARM | [ARM64 ZIP](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/Concordance-0.2.0-Windows-arm64.zip) | Extract the entire archive and open `Concordance.exe`. |
-| Linux · Intel or AMD | [x64 tar.gz](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/Concordance-0.2.0-Linux-x64.tar.gz) | Extract the archive and run `./Concordance` from the extracted directory. |
-| Linux · ARM | [ARM64 tar.gz](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/Concordance-0.2.0-Linux-arm64.tar.gz) | Extract the archive and run `./Concordance` from the extracted directory. |
+| macOS | [Universal ZIP](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/Concordance-0.2.0-macOS-universal.zip) | Move `Concordance.app` to Applications and open it. |
+| Windows | [x64 ZIP](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/Concordance-0.2.0-Windows-x64.zip) · [ARM64 ZIP](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/Concordance-0.2.0-Windows-arm64.zip) | Open `Concordance.exe` from the extracted folder. |
+| Linux | [x64 tar.gz](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/Concordance-0.2.0-Linux-x64.tar.gz) · [ARM64 tar.gz](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/Concordance-0.2.0-Linux-arm64.tar.gz) | Run `./Concordance` from the extracted folder. |
 
-Keep the extracted files together. These builds include the game and run without a separate Rust, Godot, or .NET installation. Version 0.2.0 uses a separate save folder. Start a new match if you are coming from the C# alpha.
+The macOS package runs on Apple silicon and Intel. On Windows and Linux, pick x64 for an Intel or AMD PC. Extract the entire archive and keep its files together.
 
-The macOS build uses an ad-hoc signature. If Gatekeeper asks you to review it on first launch, see [Apple’s instructions for opening a trusted app](https://support.apple.com/en-us/102445).
+If macOS asks you to review the app on first launch, see [Apple’s instructions for opening a trusted app](https://support.apple.com/en-us/102445).
+
+[Release notes](https://github.com/Aamoree99/concordance-releases/releases/tag/v0.2.0) · [SHA-256 checksums](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/SHA256SUMS.txt)
+
+## Screenshots
+
+![Capital system with an asteroid belt, industrial orbit, transit node, and system economy](screenshots/star-system.png)
+
+| Galaxy map | Research | Local multiplayer |
+| --- | --- | --- |
+| [![Surveyed systems, gate network, and home system](screenshots/galaxy.png)](screenshots/galaxy.png) | [![Technology tree and research details](screenshots/research.png)](screenshots/research.png) | [![Host lobby for a two-player local match](screenshots/lan-lobby.png)](screenshots/lan-lobby.png) |
 
 ## Play over LAN
 
-1. On the host, open **Local multiplayer → Create lobby**.
-2. On the other computer, choose the room from the list and mark yourself **Ready**. For an invite-only room, paste the invitation under **Direct connect**.
-3. The host selects **Start match**. Use version 0.2.0 on both computers.
+1. Connect both computers to the same local network and run 0.2.0 on each.
+2. On the host, open **Local multiplayer → Create lobby**. Choose **Visible on LAN** or **Invite only**, then select **Open lobby**. For an invite-only room, share the invitation shown in the lobby.
+3. On the other computer, choose the lobby from the list or paste the invitation under **Direct connect**. Select **Ready**, then have the host select **Start match**.
 
-The current LAN match supports scouting, construction, research, shared time controls, and reconnecting.
+## Report a problem
 
-## По-русски
+Include the game version, your operating system and architecture, and the steps to reproduce the issue. For a problem tied to one campaign, a screenshot or save can help.
 
-Concordance — космическая 4X-стратегия. Разведывай системы, основывай колонии и строй пути снабжения. Заключай договоры о торговле и проходе или перехватывай поставки соперника. Можно играть одному против ИИ или вдвоём по локальной сети. Язык меняется в настройках.
-
-**[Скачать 0.2.0](https://github.com/Aamoree99/concordance-releases/releases/tag/v0.2.0).** Выбери архив для своей системы и распакуй его целиком. На Windows запусти `Concordance.exe`, на Linux — `./Concordance`, на macOS перенеси `Concordance.app` в «Программы». Старые партии из C#-альфы используют отдельный формат сохранений.
-
-Для игры вдвоём открой **Локальный мультиплеер → Создать лобби**. Второй игрок выбирает комнату и нажимает **Готов**, после чего хост запускает матч. Если комната закрытая, хост копирует приглашение, а гость вставляет его в поле **По адресу**.
-
-## Feedback
-
-For a bug report, include the game version, your operating system and architecture, and the steps that reproduce the problem. A screenshot or save helps with issues that depend on the map or the state of a match.
-
-[Bug reports](https://github.com/Aamoree99/concordance-releases/issues/new/choose) · [SHA-256 checksums](https://github.com/Aamoree99/concordance-releases/releases/download/v0.2.0/SHA256SUMS.txt) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Report a bug](https://github.com/Aamoree99/concordance-releases/issues/new/choose) · [Third-party notices](THIRD_PARTY_NOTICES.md)
